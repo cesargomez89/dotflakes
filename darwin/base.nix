@@ -74,12 +74,12 @@
       "watchman"
       "node"
       "pi-coding-agent"
-      "can1357/tap/omp"
     ];
   };
 
   # Project toolchains and build libraries live in per-project devenv.nix files.
   environment.systemPackages = with pkgs; [
+    llama-cpp
   ];
 
   fonts.packages = with pkgs; [
