@@ -51,6 +51,9 @@
     ];
   };
 
+  # Enrollment secret must be placed manually at /etc/kolide-k2/secret (mode 0600).
+  services.kolide-launcher.enable = true;
+
   services.gnome.gnome-keyring.enable = true;
   services.printing.enable = true;
   services.gvfs.enable = true;

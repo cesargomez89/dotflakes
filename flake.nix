@@ -33,6 +33,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    kolide-launcher = {
+      url = "github:kolide/nix-agent/main";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nix-homebrew.url = "github:zhaofengli-wip/nix-homebrew";
 
     mac-app-util = {
@@ -50,6 +55,7 @@
       nix-darwin,
       nix-homebrew,
       mac-app-util,
+      kolide-launcher,
       ...
     }@inputs:
 
@@ -76,6 +82,7 @@
           modules = [
             stylix.nixosModules.stylix
             lanzaboote.nixosModules.lanzaboote
+            kolide-launcher.nixosModules.kolide-launcher
             home-manager.nixosModules.home-manager
             homeManagerModule
             configPath
