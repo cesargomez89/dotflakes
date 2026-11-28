@@ -22,12 +22,6 @@
     # Not following nixpkgs on purpose: keeps hits on the numtide binary cache.
     llm-agents.url = "github:numtide/llm-agents.nix";
 
-    hex = {
-      url = "github:anomalyco/hex";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.home-manager.follows = "home-manager";
-    };
-
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin";
       inputs.nixpkgs.follows = "nixpkgs";

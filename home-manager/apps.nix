@@ -115,10 +115,6 @@ in
       ]
     )
 
-    ++ lib.optionals (!isDarwin) [
-      pkgs.anomaly-hex
-    ]
-
     ++ (with llmAgentsPkgs; [
       opencode
     ]);
