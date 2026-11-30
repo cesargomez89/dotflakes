@@ -27,7 +27,6 @@
     amdgpu_top
     nvtopPackages.amd
     vulkan-tools
-    llama-cpp-vulkan
   ];
 
   desktopEnv = "gnome";
