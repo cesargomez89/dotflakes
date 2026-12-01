@@ -54,6 +54,7 @@
       "antigravity-cli"
       "paseo"
       "unsloth"
+      "android-studio"
     ];
 
     taps = [
