@@ -33,6 +33,9 @@ in
       BROWSER = "google-chrome-stable";
       NIXOS_OZONE_WL = "1";
       XDG_SESSION_TYPE = "wayland";
+      # uv-managed Pythons are generic-linux binaries that NixOS cannot run
+      UV_PYTHON_PREFERENCE = "only-system";
+      UV_PYTHON_DOWNLOADS = "never";
     };
   };
 
