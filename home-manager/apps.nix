@@ -69,6 +69,7 @@ in
       lua-language-server
       tree-sitter
       ffmpeg
+      vips
     ])
 
     # Darwin-only packages
