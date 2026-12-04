@@ -118,6 +118,5 @@ in
     )
 
     ++ (with llmAgentsPkgs; [
-      opencode
     ]);
 }
