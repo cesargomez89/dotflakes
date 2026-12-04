@@ -30,7 +30,6 @@
     amdgpu_top
     rocmPackages.rocm-smi
     nvtopPackages.amd
-    vulkan-tools
   ];
 
   desktopEnv = "gnome";
